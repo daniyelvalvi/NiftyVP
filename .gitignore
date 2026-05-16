@@ -1,0 +1,24 @@
+# Data files (large feather/parquet)
+Data/
+*.feather
+*.parquet
+*.csv
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+
+# Credentials / Claude
+.claude/
+credentials.json
+token.json
+*.token
+.env
+
+# OS
+.DS_Store
+*.swp
